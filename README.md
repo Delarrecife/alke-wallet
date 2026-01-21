@@ -5,21 +5,21 @@ Desarrollo Web Full Stack Java Trainee.
 
 ## Tecnologías
 - HTML5
-- CSS
+- CSS3
 - JavaScript
 - Bootstrap
 - jQuery
 
 ## Funcionalidades
 - Login de usuario
-- Visualización y gestión de saldo
+- Gestión de saldo
 - Depósitos
-- Envío de dinero con validación de saldo
-- Historial de movimientos
+- Envío de dinero con validación
+- Historial de movimientos con fecha y hora
 
 ## Autor
 Joaquín Torres
+
  /\_/\  
 ( -.- )  < coding...
  > ^ <
-
